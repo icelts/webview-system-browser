@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="discord_primary">#FF5865F2</color>
+    <color name="discord_dark">#FF23272A</color>
+    <color name="token_background">#FFE8E8E8</color>
+</resources>

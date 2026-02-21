@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">System WebView</string>
+    <string name="url_hint">Enter URL</string>
+    <string name="go">Go</string>
+    <string name="back">Back</string>
+    <string name="forward">Forward</string>
+    <string name="refresh">Refresh</string>
+    <string name="token_button">Token</string>
+    <string name="token_dialog_title">OAuth Token</string>
+    <string name="copy_token">Copy</string>
+    <string name="close">Close</string>
+    <string name="copy_success">Token copied</string>
+    <string name="no_token">No token found yet</string>
+    <string name="token_updated">Token updated</string>
+    <string name="loading">Loading...</string>
+    <string name="token_persisted">Token restored from storage</string>
+    <string name="invalid_target_url">Invalid target URL</string>
+</resources>

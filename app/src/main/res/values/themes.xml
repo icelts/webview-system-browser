@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.SystemWebView" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/discord_primary</item>
+        <item name="colorSecondary">@color/discord_dark</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/discord_primary</item>
+    </style>
+</resources>
